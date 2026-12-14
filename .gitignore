@@ -1,0 +1,40 @@
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.suo
+*.user
+*.VC.db
+*.VC.opendb
+
+# Build directories
+Debug/
+Release/
+x64/
+x86/
+build/
+out/
+ipch/
+
+# Compiled files
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.tlog
+*.pch
+*.ipch
+*.res
+*.lastbuildstate
+
+# Temporary files
+*.tmp
+*.log
+~$*
+Thumbs.db
+Desktop.ini
+
+# Generated reports
+rating.csv
+scholarships.csv
