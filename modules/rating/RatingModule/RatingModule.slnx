@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="RatingModule/RatingModule.vcxproj" Id="d79de65d-1369-458a-850f-2defbb9f9533" />
+</Solution>
